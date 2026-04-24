@@ -341,9 +341,7 @@ void ScoreCard::play(GameState &game_state) {
 // ===================
 
 // === Skill Card Class Implementation ===
-SkillCard::SkillCard(SkillCardType skill_card_type) {
-    // TODO: Implement this constructor
-}
+// removed redundant default impl; see inline definition below
 SkillCard::SkillCard(SkillCardType skill_card_type) : type_(skill_card_type) {}
 void SkillCard::play(GameState &game_state) {
     if (type_ == SkillCardType::MULTIPLIER) {
